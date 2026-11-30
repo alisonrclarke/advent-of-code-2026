@@ -1,4 +1,6 @@
 __pycache__
+.idea
 
 day*_input.txt
 !day*_test*_input.txt
+
