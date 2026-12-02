@@ -20,7 +20,7 @@ if test_mode:
     suffix = sys.argv[2] if len(sys.argv) > 2 else ''
     input_file = f'day{day:02}_test_input{{suffix}}.txt'
 else:
-    input_file = f'day{day:02}_input.txt'
+    input_file = 'day{day:02}_input.txt'
 
 data = utils.input_as_lines(input_file)
 """
