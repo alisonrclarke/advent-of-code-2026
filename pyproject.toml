@@ -1,0 +1,19 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Alison Clarke", email = "4507639+alisonrclarke@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+advent-of-code-2026 = "advent_of_code_2026:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
